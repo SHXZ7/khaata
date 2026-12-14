@@ -4,7 +4,7 @@ A Next.js voice ledger for a shopkeeper who is weighing goods while customers bu
 
 ## Run locally
 
-Use Node 22 and npm. Run `npm ci`, copy `.env.example` to `.env.local` if missing, and set GEMINI_API_KEY from Google AI Studio. Keep this file private. The optional GEMINI_MODEL variable defaults to gemini-3.1-flash-live-preview. Check that your project supports Live audio and ephemeral tokens. Restart after editing environment variables.
+Use Node 22 and npm. Run `npm ci`, copy `.env.example` to `.env.local` if missing, and set GEMINI_API_KEY from [Google AI Studio](https://aistudio.google.com/apikey). Keep this file private. The optional GEMINI_MODEL variable defaults to gemini-3.1-flash-live-preview. Check that your project supports Live audio and ephemeral tokens. Restart after editing environment variables.
 
 Run `npm run dev -- -H 127.0.0.1` and open http://127.0.0.1:3000 in Chrome. For production mode run `npm run build` then `npm start -- -H 127.0.0.1`. Manual entry works without a key. Voice requires a microphone, internet and localhost or HTTPS. Press the mic, wait for Listening, speak, then use the square to disconnect. Opening a form or navigating ends the call and discards any preview.
 
