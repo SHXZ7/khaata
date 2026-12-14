@@ -1,8 +1,8 @@
 node_modules/
 dist/
-.env*
 !.env.example
 *.log
 .preview/
 .next/
 Khaata-source.zip
+config.bat

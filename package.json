@@ -10,10 +10,10 @@
   },
   "type": "module",
   "scripts": {
-    "dev": "next dev --webpack",
-    "build": "next build --webpack",
+    "dev": "node init && next dev --webpack",
+    "build": "node init && next build --webpack",
     "test": "node --test",
-    "start": "next start"
+    "start": "node init && next start"
   },
   "devDependencies": {
     "playwright-core": "^1.66.0",
